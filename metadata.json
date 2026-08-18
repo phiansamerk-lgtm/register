@@ -1,0 +1,6 @@
+{
+  "name": "Course Registration System",
+  "description": "ระบบสมัครเรียนออนไลน์ที่เชื่อมต่อกับ Google Sheets และระบบแจ้งเตือนผ่าน LINE Notify ทันทีเมื่อมีผู้สมัคร",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
